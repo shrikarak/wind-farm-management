@@ -1,0 +1,25 @@
+<div class="container">
+  <h1>Turbines</h1>
+  <table class="table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Power Output</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let turbine of turbines">
+        <td>{{ turbine.id }}</td>
+        <td>{{ turbine.name }}</td>
+        <td>{{ turbine.power_output }}</td>
+        <td>{{ turbine.status }}</td>
+        <td>
+          <a [routerLink]="['/turbines', turbine.id]" class="btn btn-primary">Details</a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

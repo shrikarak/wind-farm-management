@@ -1,0 +1,11 @@
+<div class="container" *ngIf="station">
+  <h1>{{ station.name }}</h1>
+  <div class="card">
+    <div class="card-body">
+      <p><strong>ID:</strong> {{ station.id }}</p>
+      <p><strong>Wind Speed:</strong> {{ station.wind_speed }}</p>
+      <p><strong>Wind Direction:</strong> {{ station.wind_direction }}</p>
+      <p><strong>Temperature:</strong> {{ station.temperature }}</p>
+    </div>
+  </div>
+</div>

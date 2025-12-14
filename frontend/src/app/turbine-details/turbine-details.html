@@ -1,0 +1,13 @@
+<div class="container" *ngIf="turbine">
+  <h1>{{ turbine.name }}</h1>
+  <div class="card">
+    <div class="card-body">
+      <p><strong>ID:</strong> {{ turbine.id }}</p>
+      <p><strong>Power Output:</strong> {{ turbine.power_output }}</p>
+      <p><strong>Wind Speed:</strong> {{ turbine.wind_speed }}</p>
+      <p><strong>Wind Direction:</strong> {{ turbine.wind_direction }}</p>
+      <p><strong>Rotor Speed:</strong> {{ turbine.rotor_speed }}</p>
+      <p><strong>Status:</strong> {{ turbine.status }}</p>
+    </div>
+  </div>
+</div>

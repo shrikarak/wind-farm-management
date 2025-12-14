@@ -1,0 +1,23 @@
+<div class="container">
+  <h1>Alarms</h1>
+  <table class="table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Description</th>
+        <th>Severity</th>
+        <th>Status</th>
+        <th>Turbine ID</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let alarm of alarms">
+        <td>{{ alarm.id }}</td>
+        <td>{{ alarm.description }}</td>
+        <td>{{ alarm.severity }}</td>
+        <td>{{ alarm.status }}</td>
+        <td>{{ alarm.turbineId }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
